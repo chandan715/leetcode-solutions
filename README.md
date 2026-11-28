@@ -58,6 +58,7 @@ To consistently improve problem-solving skills and become interview-ready for pr
 | [0217-contains-duplicate](https://github.com/chandan715/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/chandan715/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/chandan715/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/chandan715/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -104,6 +105,7 @@ To consistently improve problem-solving skills and become interview-ready for pr
 | ------- |
 | [0169-majority-element](https://github.com/chandan715/leetcode-solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/chandan715/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/chandan715/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -113,6 +115,7 @@ To consistently improve problem-solving skills and become interview-ready for pr
 | ------- |
 | [0125-valid-palindrome](https://github.com/chandan715/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/chandan715/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/chandan715/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -129,4 +132,8 @@ To consistently improve problem-solving skills and become interview-ready for pr
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/chandan715/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/chandan715/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
